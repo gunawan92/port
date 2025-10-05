@@ -5,7 +5,7 @@
       scrolled ? 'bg-white shadow backdrop-blur' : 'bg-white/90'
     ]"
   >
-    <div class="max-w-7xl mx-auto flex items-center justify-between px-2 h-16">
+    <div class="max-w-7xl mx-auto flex items-center justify-between px-12 h-16">
       <!-- Logo -->
       <a href="#home" class="flex items-center space-x-2">
         <img :src="LogoOrca" alt="Orca" class="h-10 md:h-12 w-auto" />
@@ -68,9 +68,9 @@ export default {
       navItems: [
         { href: '#home', label: 'Home' },
         { href: '#about', label: 'About' },
-        { href: '#services', label: 'Services' },
+        // { href: '#services', label: 'Services' },
         { href: '#portfolio', label: 'Portfolio' },
-        { href: '#pricing', label: 'Pricing' },
+        { href: '#skill', label: 'Skill' },
         { href: '#contact', label: 'Contact' },
       ],
       scrolled: false,
