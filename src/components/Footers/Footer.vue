@@ -53,7 +53,7 @@
             </button>
           </div>
         </div>
-        <div class="w-full lg:w-6/12 px-4">
+        <!-- <div class="w-full lg:w-6/12 px-4">
           <div class="flex flex-wrap items-top mb-6">
             <div class="w-full lg:w-4/12 px-4 ml-auto">
               <span
@@ -138,7 +138,7 @@
               </ul>
             </div>
           </div>
-        </div>
+        </div> -->
       </div>
       <hr class="my-6 border-blueGray-300" />
       <div
@@ -146,7 +146,7 @@
       >
         <div class="w-full md:w-4/12 px-4 mx-auto text-center">
           <div class="text-sm text-blueGray-500 font-semibold py-1">
-            Copyright © {{ date }} Vue Notus by
+            Copyright © {{ date }} Gunwp
             <a
               href="https://www.creative-tim.com?ref=vn-footer"
               class="text-blueGray-500 hover:text-blueGray-800"
