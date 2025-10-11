@@ -75,7 +75,7 @@ export default async function handler(req, res) {
           host: 'smtp.gmail.com',
           port: 587,
           secure: false,
-          auth: { user: process.env.MAIL_USER, pass: process.env.MAIL_PASS1 || process.env.MAIL_PASS2 || process.env.MAIL_PASS },
+          auth: { user: process.env.MAIL_USER, pass: process.env.MAIL_PASS2 },
           tls: { ciphers: 'SSLv3' },
         })
         await transporter587.verify()
