@@ -48,7 +48,7 @@
             :disabled="loading"
             class="bg-emerald-600 hover:bg-emerald-700 active:bg-emerald-800 text-white px-8 py-3 rounded-lg font-semibold text-lg shadow-md hover:shadow-lg transition-all duration-200 disabled:opacity-60"
           >
-            {{ loading ? 'Sending...' : 'Send Message' }}
+            {{ loading ? 'Sending...' : 'Send' }}
           </button>
         </div>
   
