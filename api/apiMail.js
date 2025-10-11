@@ -1,7 +1,11 @@
 // api/send-email.js
 import nodemailer from 'nodemailer'
 
+
+
 export default async function handler(req, res) {
+  const MAIL_PASS = process.env.MAIL_PASS1 || process.env.MAIL_PASS2 ; // jangan di-hardcode di prod
+
   if (req.method !== 'POST') {
     return res.status(405).json({ ok: false, error: 'Method Not Allowed' })
   }
@@ -19,7 +23,7 @@ export default async function handler(req, res) {
       secure: true,
       auth: {
         user: process.env.MAIL_USER,
-        pass: process.env.MAIL_PASS,
+        pass: MAIL_PASS,
       },
     })
 
