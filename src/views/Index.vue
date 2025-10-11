@@ -45,11 +45,15 @@
           <div class="relative flex flex-col min-w-0 break-words bg-white w-full mb-6 shadow-xl rounded-lg -mt-64">
             <div class="px-6">
               <div class="flex flex-wrap justify-center">
-                <div class="w-full lg:w-3/12 px-4 lg:order-2 flex justify-center">
+                <div class="w-full lg:w-4/12 px-2 lg:order-2 flex justify-center">
                   <div class="relative">
                     <img alt="..." :src="gun2wp"
                       class="shadow-xl rounded-full h-auto align-middle border-none absolute -m-16 -ml-20 lg:-ml-16 max-w-150-px" />
                   </div>
+                </div>
+                <div class="lg:w-4/12 lg:order-4 flex justify-center">
+                  
+                    
                 </div>
 
                 <div class="w-full lg:w-4/12 px-4 lg:order-3 lg:text-right lg:self-center">

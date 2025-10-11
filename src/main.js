@@ -95,3 +95,23 @@ if (process.env.NODE_ENV !== "production") {
   app.config.devtools = true;
 }
 app.mount("#app");
+
+// Capture route change for meta + analytics
+router.afterEach((to) => {
+  const defaultTitle = 'Gunawan Portfolio'
+  const defaultDesc = 'UX / UI / Frontend Developer'
+
+  document.title = to.meta.title || defaultTitle
+
+  const metaDesc = document.querySelector('meta[name="description"]')
+  if (metaDesc) {
+    metaDesc.setAttribute('content', to.meta.description || defaultDesc)
+  }
+
+  // GA page view
+  if (window.gtag) {
+    window.gtag('event', 'page_view', {
+      page_path: to.fullPath,
+    })
+  }
+})
