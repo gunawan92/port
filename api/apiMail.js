@@ -1,4 +1,5 @@
-// api/send-email.js
+export const config = { runtime: 'nodejs' } 
+
 import nodemailer from 'nodemailer'
 
 // helper sederhana

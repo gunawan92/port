@@ -4,7 +4,7 @@
             class="bg-white shadow-xl rounded-2xl p-8 mx-auto max-w-2xl space-y-6 border border-gray-100">
             <!-- Input Nama -->
             <div>
-                <label class="block text-gray-700 font-medium mb-2">Name</label>
+                <label class="block text-gray-700 font-medium mb-2 text-left">Name</label>
                 <input v-model="name" type="text" placeholder="Your full name"
                     class="w-full border border-gray-300 focus:ring-2 focus:ring-emerald-400 focus:border-emerald-400 rounded-lg px-4 py-3 transition-all duration-200 outline-none"
                     required />
@@ -12,7 +12,7 @@
 
             <!-- Input Email -->
             <div>
-                <label class="block text-gray-700 font-medium mb-2">Email</label>
+                <label class="block text-gray-700 font-medium mb-2 text-left">Email</label>
                 <input v-model="email" type="email" placeholder="you@example.com"
                     class="w-full border border-gray-300 focus:ring-2 focus:ring-emerald-400 focus:border-emerald-400 rounded-lg px-4 py-3 transition-all duration-200 outline-none"
                     required />
@@ -20,16 +20,16 @@
 
             <!-- Pesan -->
             <div>
-                <label class="block text-gray-700 font-medium mb-2">Message</label>
+                <label class="block text-gray-700 font-medium mb-2 text-left">Message</label>
                 <textarea v-model="message" rows="5" placeholder="Write your message..."
                     class="w-full border border-gray-300 focus:ring-2 focus:ring-emerald-400 focus:border-emerald-400 rounded-lg px-4 py-3 transition-all duration-200 outline-none resize-none"
                     required></textarea>
             </div>
 
             <!-- Tombol Kirim -->
-            <div class="text-center">
+            <div class="text-center w-full">
                 <button :disabled="loading"
-                    class="bg-emerald-600 hover:bg-emerald-700 active:bg-emerald-800 text-white px-8 py-3 rounded-lg font-semibold text-lg shadow-md hover:shadow-lg transition-all duration-200 disabled:opacity-60">
+                    class="bg-emerald-600 w-full hover:bg-emerald-700 active:bg-emerald-800 text-white px-8 py-3 rounded-lg font-semibold text-lg shadow-md hover:shadow-lg transition-all duration-200 disabled:opacity-60">
                     {{ loading ? 'Sending...' : 'Send' }}
                 </button>
             </div>
@@ -86,52 +86,26 @@ export default {
         },
 
         async submit() {
-            this.loading = true
-            this.ok = false
-            this.error = false
-            this.errMsg = ""
-
-            // Validasi dasar
-            if (this.hasHtml(this.name) || this.hasHtml(this.email) || this.hasHtml(this.message)) {
-                this.loading = false
-                this.error = true
-                this.errMsg = "Input tidak boleh mengandung tag HTML."
-                return
-            }
-            // Validasi panjang (hindari spam)
-            if (this.message.length > 2000) {
-                this.loading = false
-                this.error = true
-                this.errMsg = "Pesan terlalu panjang (maks. 2000 karakter)."
-                return
-            }
+            this.loading = true; this.ok = false; this.error = false;
 
             try {
-                const payload = {
-                    name: this.name.trim(),
-                    email: this.email.trim(),
-                    // amankan lagi (opsional): stripTags agar pasti bersih
-                    message: this.stripTags(this.message).trim(),
-                }
-
                 const res = await fetch('/api/apiMail', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify(payload),
-                })
-                const data = await res.json()
-                if (data.ok) {
-                    this.ok = true
-                    this.name = this.email = this.message = ''
-                } else {
-                    this.error = true
-                    this.errMsg = data.error || "Gagal mengirim. Coba lagi."
-                }
+                    body: JSON.stringify({
+                        name: this.name.trim(),
+                        email: this.email.trim(),
+                        message: this.message.trim(),
+                    }),
+                });
+                const data = await res.json();
+                this.ok = !!data.ok;
+                this.error = !data.ok;
+                if (data.ok) { this.name = ''; this.email = ''; this.message = ''; }
             } catch (e) {
-                this.error = true
-                this.errMsg = "Terjadi kesalahan jaringan."
+                this.error = true;
             } finally {
-                this.loading = false
+                this.loading = false;
             }
         },
     },
