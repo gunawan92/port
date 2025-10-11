@@ -16,10 +16,10 @@
               </p>
             </section>
 
-            <a href="#" target="_blank"
+            <!-- <a href="#" target="_blank"
               class="get-started text-white font-bold mx-4 px-12 py-4 rounded outline-none focus:outline-none mr-1 mb-1 bg-emerald-500 active:bg-emerald-600 uppercase text-sm shadow hover:shadow-lg ease-linear transition-all duration-150">
               Whatsapp
-            </a>
+            </a> -->
 
           </div>
         </div>
@@ -37,7 +37,8 @@
           <span id="blackOverlay" class="w-full h-full absolute opacity-100 bg-black"></span>
         </div>
 
-        <img v-parallax="{ speed: .45, axis: 'y', from: -40, to: 40, opacity: [0.85, 1], blur: [2, 0] }" class="relative -top-4 max-h-420-px" :src="stelarAR" alt="..." />
+        <img v-parallax="{ speed: .45, axis: 'y', from: -40, to: 40, opacity: [0.85, 1], blur: [2, 0] }"
+          class="relative -top-4 max-h-420-px" :src="stelarAR" alt="..." />
       </section>
       <section class="relative py-10 bg-cover" :style="{ backgroundImage: `url(${backGun})` }">
         <div class="container mx-auto px-4 py-0">
@@ -118,14 +119,12 @@
             class="text-4xl md:text-5xl font-bold text-white mb-6">
             My Journey
           </h1>
-          <h4 v-parallax="{ speed: .45, axis: 'y', from: -40, to: 40, opacity: [0.85, 1], blur: [2, 0] }" class="font-bold tracking-tight text-white">
-            2017 GRADUATED from Interstudi as DKV
-          </h4>
-        
+
         </div>
         <div class="container-timeline">
 
-          <div v-parallax="{ speed: .45, axis: 'y', from: -40, to: 40, opacity: [0.85, 1], blur: [2, 0] }" class="timeline-block timeline-block-left">
+          <div v-parallax="{ speed: .45, axis: 'y', from: -40, to: 40, opacity: [0.85, 1], blur: [2, 0] }"
+            class="timeline-block timeline-block-left">
             <div class="marker"></div>
             <div class="timeline-content">
               <h3>STELA INDONESIA</h3>
@@ -143,15 +142,13 @@
                 feature that streamlines transportation for parents and guardians. <br /><br />
                 Introduced a gamified feature with rewards, increasing app
                 engagement and driving a 20% boost in app performance.</p>
-              <button
-               @click="openPortfolio4"
+              <button @click="openPortfolio4"
                 class="bg-emerald-500 active:bg-emerald-600  text-white font-bold hover:shadow-md shadow text-md w-full px-4 py-2 my-4 rounded outline-none focus:outline-none sm:mr-2 mb-1 ease-linear transition-all duration-150"
                 type="button">
                 The Portfolio
               </button>
 
-              <button
-               @click="openProject"
+              <button @click="openProject"
                 class="bg-emerald-500 active:bg-emerald-600  text-white font-bold hover:shadow-md shadow text-md w-full px-4 py-2 my-4 rounded outline-none focus:outline-none sm:mr-2 mb-1 ease-linear transition-all duration-150"
                 type="button">
                 lastest projects
@@ -159,7 +156,8 @@
             </div>
           </div>
 
-          <div v-parallax="{ speed: .45, axis: 'y', from: -40, to: 40, opacity: [0.85, 1], blur: [2, 0] }" class="timeline-block timeline-block-right">
+          <div v-parallax="{ speed: .45, axis: 'y', from: -40, to: 40, opacity: [0.85, 1], blur: [2, 0] }"
+            class="timeline-block timeline-block-right">
             <div class="marker"></div>
             <div class="timeline-content">
               <h3>MAGNA INDONESIA</h3>
@@ -176,8 +174,7 @@
                 Successfully implemented social media strategies on Instagram,
                 driving increased brand awareness and engagement</p>
 
-              <button
-               @click="openPortfolio3"
+              <button @click="openPortfolio3"
                 class="bg-emerald-500 active:bg-emerald-600  text-white font-bold hover:shadow-md shadow text-md w-full px-4 py-2 my-4 rounded outline-none focus:outline-none sm:mr-2 mb-1 ease-linear transition-all duration-150"
                 type="button">
                 The Portfolio
@@ -185,7 +182,8 @@
             </div>
           </div>
 
-          <div v-parallax="{ speed: .45, axis: 'y', from: -40, to: 40, opacity: [0.85, 1], blur: [2, 0] }" class="timeline-block timeline-block-left">
+          <div v-parallax="{ speed: .45, axis: 'y', from: -40, to: 40, opacity: [0.85, 1], blur: [2, 0] }"
+            class="timeline-block timeline-block-left">
             <div class="marker"></div>
             <div class="timeline-content">
               <h3>MARKPLUS INC</h3>
@@ -203,8 +201,7 @@
                 journey</p>
 
 
-              <button
-               @click="openPortfolio2"
+              <button @click="openPortfolio2"
                 class="bg-emerald-500 active:bg-emerald-600  text-white font-bold hover:shadow-md shadow text-md w-full px-4 py-2 my-4 rounded outline-none focus:outline-none sm:mr-2 mb-1 ease-linear transition-all duration-150"
                 type="button">
                 The Portfolio
@@ -212,7 +209,8 @@
             </div>
           </div>
 
-          <div v-parallax="{ speed: .45, axis: 'y', from: -40, to: 40, opacity: [0.85, 1], blur: [2, 0] }" class="timeline-block timeline-block-right">
+          <div v-parallax="{ speed: .45, axis: 'y', from: -40, to: 40, opacity: [0.85, 1], blur: [2, 0] }"
+            class="timeline-block timeline-block-right">
             <div class="marker"></div>
             <div class="timeline-content">
               <h3>GARUDA VISI NUSANTARA</h3>
@@ -230,8 +228,7 @@
                 devices.
               </p>
 
-              <button
-               @click="openPortfolio"
+              <button @click="openPortfolio"
                 class="bg-emerald-500 active:bg-emerald-600  text-white font-bold hover:shadow-md shadow text-md w-full px-4 py-2 my-4 rounded outline-none focus:outline-none sm:mr-2 mb-1 ease-linear transition-all duration-150"
                 type="button">
                 The Portfolio
@@ -239,28 +236,18 @@
             </div>
           </div>
 
-
-
-
-
         </div>
       </section>
     </main>
 
-    <section id="skill" class=" md:mt-10 pb-10 relative">
-      <div class="container mx-auto px-4 pb-32 pt-48">
-        <div class="items-center flex flex-wrap">
+    <section id="skill" class=" md:mt-2 pb-2 relative">
+      <div class="container mx-auto px-4 pb-2 pt-4">
+          <skillGun />
+<!-- 
+
           <div class="w-full md:w-5/12 ml-auto px-12 md:px-4">
             <div class="md:pr-12">
-        
-          
-              <!-- <p class="mt-4 text-lg leading-relaxed text-blueGray-500">
-                This extension comes a lot of fully coded examples that help you
-                get started faster. You can adjust the colors and also the
-                programming language. You can change the text and images and
-                you're good to go.
-              </p> -->
-              <!-- <ul class="list-none mt-6">
+
                 <li class="py-2">
                   <div class="flex items-center">
                     <div>
@@ -306,7 +293,7 @@
                     </div>
                   </div>
                 </li>
-              </ul> -->
+              
             </div>
           </div>
 
@@ -315,21 +302,22 @@
                 transform: scale(1) perspective(1040px) rotateY(-11deg)
                   rotateX(2deg) rotate(2deg);
               " :src="documentation" />
-          </div>
-        </div>
-      </div>
+          </div> -->
+
+
+     </div>
     </section>
 
-
-    <parallaxBg :src="backGun" :speed="0.55" heightClass="h-[500px] md:h-[600px]" overlay="bg-black/40" id="portfolio"
-      class=" bg-blueGray-600 overflow-hidden">
-      <div class="container mx-auto ">
-        <portCard />
-      </div>
-
-
-
-    </parallaxBg>
+<parallaxBg
+  :src="backGun"
+  :speed="0.55"
+  heightClass="h-[800px] md:h-[1200px]"
+  overlay="bg-black/10"
+  id="portfolio"
+  class="bg-black relative bg-cover bg-center bg-no-repeat overflow-hidden"
+>
+  <portCard />
+</parallaxBg>
 
 
 
@@ -357,6 +345,7 @@ import profile from "@/assets/img/profile.jpg";
 import landing from "@/assets/img/landing.jpg";
 import gun2wp from "@/assets/img/gun.jpg"
 import parallaxBg from '../components/port/parallaxBg.vue'
+import skillGun from "../components/port/skillGun.vue";
 
 
 export default {
@@ -364,10 +353,10 @@ export default {
   data() {
     return {
       portfolioGavin: 'https://bit.ly/3VF6C8R',
-      portfolioMarkplus : 'https://bit.ly/4cAtv45',
-      portfolioMagna : 'https://bit.ly/3VXBEdi',
-      portfolioStela : 'https://bit.ly/3KWcQfs',
-      portfolioKoni :'https://app.konitangsel.or.id',
+      portfolioMarkplus: 'https://bit.ly/4cAtv45',
+      portfolioMagna: 'https://bit.ly/3VXBEdi',
+      portfolioStela: 'https://bit.ly/3KWcQfs',
+      portfolioKoni: 'https://app.konitangsel.or.id',
       backGun,
       stelarBG,
       stelarAR,
@@ -390,6 +379,7 @@ export default {
     FooterComponent,
     portCard,
     parallaxBg,
+    skillGun,
   },
   methods: {
     openPortfolio() {
@@ -415,6 +405,20 @@ html {
   scroll-behavior: smooth;
 }
 
+.parallax-bg {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+@media (max-width: 768px) {
+  .parallax-bg {
+    background-size: cover !important;
+    background-position: center top !important;
+    min-height: 100vh; /* agar full tinggi layar */
+  }
+}
+
 /* ==== TIMELINE (rapi & responsif) ==== */
 
 /* container pegang posisi agar ::before menempel */
@@ -422,7 +426,7 @@ html {
   position: relative;
   max-width: 980px;
   /* biar rapi di desktop */
-  margin: 3rem auto 0;
+  margin: 1rem auto 0;
   /* pusatkan */
   padding: 0 1rem;
 }
@@ -431,15 +435,15 @@ html {
 .container-timeline::before {
   content: "";
   position: absolute;
-  top: 0;
-  bottom: 0;
+  top: 29px;
+  bottom: 22%;
   /* full height tanpa hardcode */
   left: 50%;
   width: 3px;
-  transform: translateX(-50%);
+  transform: translateX(-0%);
   background: linear-gradient(180deg, #c7e6ff, #e5e7eb, #c7e6ff);
   border-radius: 9999px;
-  z-index: 1;
+  z-index: 0;
 }
 
 /* 1 item timeline */
@@ -476,7 +480,7 @@ html {
   border: 2px solid #f5f7fa;
   /* ring putih */
   box-shadow: 0 0 0 4px rgba(79, 193, 233, 0.15);
-  z-index: 2;
+  z-index: 1;
   /* di atas garis */
 }
 
