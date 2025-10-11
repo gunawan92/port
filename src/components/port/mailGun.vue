@@ -138,7 +138,7 @@ export default {
           message: this.stripTags(this.message).trim(),
         }
 
-        const res = await fetch('/api/send-email', {
+        const res = await fetch('/api/apiMail', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify(payload),
