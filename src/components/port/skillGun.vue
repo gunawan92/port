@@ -1,12 +1,11 @@
 <template>
-  <section id="skills" class="bg-slate-50 py-24">
+  <section id="skills" class="space-white-band py-24">
     <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
       <div class="max-w-3xl">
-        <span class="text-xs font-bold tracking-[0.2em] text-emerald-600">CAPABILITIES</span>
-        <h2 class="mt-3 text-3xl font-bold tracking-tight text-slate-900 md:text-5xl">Cara saya membantu produk bergerak maju.</h2>
+        <span class="text-xs font-bold tracking-[0.2em] text-emerald-600">DESIGN · IDEAS · TECHNOLOGY</span>
+        <h2 class="mt-3 text-3xl font-bold tracking-tight text-slate-900 md:text-5xl">Dari ide yang berani sampai interface yang bisa digunakan.</h2>
         <p class="mt-4 text-lg leading-relaxed text-slate-600">
-          Bukan hanya membuat layar yang terlihat bagus. Saya menghubungkan kebutuhan pengguna, tujuan bisnis,
-          dan implementasi teknis menjadi keputusan produk yang bisa dikerjakan.
+          Saya menggabungkan cara berpikir visual dari DKV, product thinking, dan pemahaman frontend untuk menghasilkan produk digital yang jelas, menarik, dan realistis untuk dibangun.
         </p>
       </div>
 
@@ -30,6 +29,35 @@
           </div>
         </article>
       </div>
+
+      <div class="process-callout mt-16 rounded-3xl p-6 md:p-10">
+        <div class="max-w-2xl">
+          <span class="text-xs font-bold tracking-[0.2em] text-emerald-300">HOW I WORK</span>
+          <h3 class="mt-3 text-2xl font-bold text-white md:text-4xl">Ide tidak berhenti sebagai visual.</h3>
+          <p class="mt-4 leading-relaxed text-slate-300">
+            Saya membawa gagasan dari eksplorasi konsep menuju alur, prototype, interface, dan implementasi
+            yang bisa dipahami pengguna maupun developer.
+          </p>
+        </div>
+
+        <div class="mt-8 grid gap-4 md:grid-cols-3">
+          <div class="process-step">
+            <span>01</span>
+            <strong>Pahami</strong>
+            <p>Temukan konteks, kebutuhan, dan masalah yang sebenarnya.</p>
+          </div>
+          <div class="process-step">
+            <span>02</span>
+            <strong>Rancang</strong>
+            <p>Ubah insight menjadi konsep, alur, dan sistem visual.</p>
+          </div>
+          <div class="process-step">
+            <span>03</span>
+            <strong>Wujudkan</strong>
+            <p>Validasi dan bawa desain menjadi produk yang bisa dipakai.</p>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 </template>
@@ -43,16 +71,16 @@ export default {
         {
           number: '01',
           focus: 'Understand',
-          title: 'UX Research & Product Thinking',
-          description: 'Memetakan perilaku, pain point, dan prioritas pengguna sebelum keputusan visual dibuat.',
-          tools: ['Interview', 'Usability Test', 'Analytics'],
-          output: 'Output: insight, user flow, dan prioritas fitur',
+          title: 'Creative Direction & Visual Thinking',
+          description: 'Mengolah ide, konsep, storytelling, dan sistem visual agar produk punya karakter yang kuat tanpa kehilangan kejelasan.',
+          tools: ['DKV', 'Visual System', 'Storytelling'],
+          output: 'Output: konsep visual, moodboard, dan arah kreatif',
         },
         {
           number: '02',
           focus: 'Design',
-          title: 'UI Design & Design System',
-          description: 'Menerjemahkan kebutuhan produk menjadi interface yang konsisten, jelas, dan siap dipakai lintas perangkat.',
+          title: 'Product UI & Design System',
+          description: 'Menerjemahkan konsep dan kebutuhan pengguna menjadi interface yang konsisten, jelas, dan siap dipakai lintas perangkat.',
           tools: ['Figma', 'Design System', 'Auto Layout'],
           output: 'Output: wireframe, high-fidelity UI, dan prototype',
         },
@@ -67,8 +95,8 @@ export default {
         {
           number: '04',
           focus: 'Ship',
-          title: 'Frontend Collaboration',
-          description: 'Menjaga agar keputusan desain tetap hidup ketika masuk ke kode dan bisa dipahami oleh developer.',
+          title: 'Visual Technology & Frontend',
+          description: 'Membawa ide visual ke interface yang responsif dan membantu memastikan desain tetap hidup ketika masuk ke kode.',
           tools: ['Vue.js', 'HTML/CSS', 'Tailwind'],
           output: 'Output: handoff yang jelas dan implementasi responsif',
         },
