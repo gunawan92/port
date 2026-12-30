@@ -102,7 +102,10 @@
                 <div class="flex flex-wrap justify-center">
                   <div class="w-full lg:w-9/12 px-4">
                     <p class="mb-4 text-lg leading-relaxed text-blueGray-700">
-                      Saya Gunawan Wiratma Putra, S.Ds., berlatar belakang Desain Komunikasi Visual. Saya memulai dari dunia visual, branding, dan komunikasi, lalu berkembang ke UI/UX, frontend, dan produk digital.\n                      Kekuatan saya ada pada ide yang berani, visual thinking, dan kemampuan menerjemahkan konsep menjadi teknologi yang bisa digunakan.
+                      Saya Gunawan Wiratma Putra, S.Ds., berlatar belakang Desain Komunikasi Visual. Saya memulai dari dunia visual, branding, dan komunikasi, lalu berkembang ke UI/UX, frontend, dan produk digital.
+                    </p>
+                    <p class="mb-0 text-lg leading-relaxed text-blueGray-700">
+                      Kekuatan saya ada pada ide yang berani, visual thinking, dan kemampuan menerjemahkan konsep menjadi teknologi yang bisa digunakan.
                     </p>
 
                   </div>
@@ -113,131 +116,114 @@
         </div>
         <div class="text-center">
           <!-- Experience highlights -->
-          <h1 v-parallax="{ speed: .45, axis: 'y', from: -40, to: 40, opacity: [0.85, 1], blur: [2, 0] }"
-            class="text-4xl md:text-5xl font-bold text-white mb-3">
-            Experience that ships
-          </h1>
+          <span class="timeline-section-kicker">SELECTED CONTRIBUTIONS</span>
+          <h2 v-parallax="{ speed: .45, axis: 'y', from: -40, to: 40, opacity: [0.85, 1], blur: [2, 0] }"
+            class="timeline-heading text-white mb-3">
+            Ideas that ship.
+          </h2>
           <p class="timeline-intro mx-auto mb-10 max-w-2xl px-4 text-center">
             Beberapa peran dan produk yang membentuk cara saya berpikir tentang pengguna, bisnis, dan teknologi.
           </p>
 
         </div>
         <div class="container-timeline">
-
           <div v-parallax="{ speed: .45, axis: 'y', from: -40, to: 40, opacity: [0.85, 1], blur: [2, 0] }"
             class="timeline-block timeline-block-left">
             <div class="marker"></div>
-            <div class="timeline-content">
-              <h3>STELA INDONESIA</h3>
-              <p><i>February2022 - <b>currently working</b></i></p>
-              <span>UIX Programmer - Lead Frontend Division</span>
-
-              <p>Everaged Google Analytics to conduct in-depth data analysis and
-                identify user behavior patterns for STELA's website and app.<br /><br />
-                Spearheaded the development of Kantin Digital, a comprehensive
-                mobile app for ordering and managing school canteen meals.<br /><br />
-                Employed a user-centered design approach, conducting extensive
-                user research and field evaluations to ensure Kantin Digital's usability
-                and effectiveness.<br /><br />
-                Extended the app's functionality to include Almarjan School Pick-up, a
-                feature that streamlines transportation for parents and guardians. <br /><br />
-                Introduced a gamified feature with rewards, increasing app
-                engagement and driving a 20% boost in app performance.</p>
-              <button @click="openPortfolio4"
-                class="bg-emerald-500 active:bg-emerald-600  text-white font-bold hover:shadow-md shadow text-md w-full px-4 py-2 my-4 rounded outline-none focus:outline-none sm:mr-2 mb-1 ease-linear transition-all duration-150"
-                type="button">
-                The Portfolio
-              </button>
-
-              <button @click="openProject"
-                class="bg-emerald-500 active:bg-emerald-600  text-white font-bold hover:shadow-md shadow text-md w-full px-4 py-2 my-4 rounded outline-none focus:outline-none sm:mr-2 mb-1 ease-linear transition-all duration-150"
-                type="button">
-                Lihat proyek terbaru
-              </button>
-            </div>
+            <article class="timeline-content">
+              <div class="timeline-card-head">
+                <div>
+                  <span class="timeline-kicker">CURRENT · 2022—NOW</span>
+                  <h3>STELA Indonesia</h3>
+                </div>
+                <span class="timeline-role">UIX Programmer · Lead Frontend</span>
+              </div>
+              <p class="timeline-summary">Menyederhanakan pengalaman digital sekolah melalui produk, aplikasi, dan sistem operasional yang saling terhubung.</p>
+              <ul class="timeline-points">
+                <li>Merancang alur aplikasi dari riset pengguna sampai implementasi frontend.</li>
+                <li>Mengembangkan pengalaman Kantin Digital dan School Pick-up.</li>
+                <li>Mendukung absensi, pembayaran, dan operasional sekolah yang lebih terstruktur.</li>
+              </ul>
+              <div class="timeline-tags"><span>Product Design</span><span>Mobile App</span><span>Frontend</span></div>
+              <div class="timeline-actions">
+                <button @click="openPortfolio4" class="timeline-button" type="button">Lihat studi kasus</button>
+                <button @click="openProject" class="timeline-button timeline-button-secondary" type="button">Proyek terbaru</button>
+              </div>
+            </article>
           </div>
 
           <div v-parallax="{ speed: .45, axis: 'y', from: -40, to: 40, opacity: [0.85, 1], blur: [2, 0] }"
             class="timeline-block timeline-block-right">
             <div class="marker"></div>
-            <div class="timeline-content">
-              <h3>MAGNA INDONESIA</h3>
-              <p><i>April 2019 - June 2020</i></p>
-              <span>MOTION GRAPHIC</span>
-
-              <p>Developed and executed a comprehensive personal branding strategy,
-                encompassing videography (journalistic style), motion graphics, and
-                WordPress website development.<br /> <br />
-                Created engaging and informative video content that captured
-                audience attention and effectively conveyed brand messages.<br /> <br />
-                Designed and developed user-friendly WordPress websites that
-                aligned with brand identity and enhanced online presence.<br /> <br />
-                Successfully implemented social media strategies on Instagram,
-                driving increased brand awareness and engagement</p>
-
-              <button @click="openPortfolio3"
-                class="bg-emerald-500 active:bg-emerald-600  text-white font-bold hover:shadow-md shadow text-md w-full px-4 py-2 my-4 rounded outline-none focus:outline-none sm:mr-2 mb-1 ease-linear transition-all duration-150"
-                type="button">
-                The Portfolio
-              </button>
-            </div>
+            <article class="timeline-content">
+              <div class="timeline-card-head">
+                <div>
+                  <span class="timeline-kicker">2019—2020</span>
+                  <h3>MAGNA Indonesia</h3>
+                </div>
+                <span class="timeline-role">Motion & Digital Branding</span>
+              </div>
+              <p class="timeline-summary">Menggabungkan branding, video, motion, dan WordPress untuk memperkuat komunikasi digital.</p>
+              <ul class="timeline-points">
+                <li>Menerjemahkan identitas brand menjadi visual yang konsisten.</li>
+                <li>Membuat video dan motion graphic untuk menyampaikan pesan secara lebih hidup.</li>
+                <li>Membangun website WordPress yang selaras dengan karakter brand.</li>
+              </ul>
+              <div class="timeline-tags"><span>Branding</span><span>Motion</span><span>WordPress</span></div>
+              <div class="timeline-actions">
+                <button @click="openPortfolio3" class="timeline-button" type="button">Lihat studi kasus</button>
+              </div>
+            </article>
           </div>
 
           <div v-parallax="{ speed: .45, axis: 'y', from: -40, to: 40, opacity: [0.85, 1], blur: [2, 0] }"
             class="timeline-block timeline-block-left">
             <div class="marker"></div>
-            <div class="timeline-content">
-              <h3>MARKPLUS INC</h3>
-              <p><i>September 2018 - March 2019</i></p>
-              <span>UIX Programmer</span>
-              <p>Created high-fidelity mockups and interactive prototypes in Adobe XD
-                to showcase the functionality and user interface for the ticketing and
-                class package web applications. Collaborated with developers to
-                ensure successful implementation. <br /><br />
-                Developed and implemented responsive email blasts using HTML and
-                CSS to promote the ticketing and class packages.<br /><br />
-                Leveraged user research (user interviews, A/B testing) to understand
-                user needs and pain points for the ticketing and class package web
-                applications. Designed user flows and wireframes to optimize the user
-                journey</p>
-
-
-              <button @click="openPortfolio2"
-                class="bg-emerald-500 active:bg-emerald-600  text-white font-bold hover:shadow-md shadow text-md w-full px-4 py-2 my-4 rounded outline-none focus:outline-none sm:mr-2 mb-1 ease-linear transition-all duration-150"
-                type="button">
-                The Portfolio
-              </button>
-            </div>
+            <article class="timeline-content">
+              <div class="timeline-card-head">
+                <div>
+                  <span class="timeline-kicker">2018—2019</span>
+                  <h3>MarkPlus Inc.</h3>
+                </div>
+                <span class="timeline-role">UIX Programmer</span>
+              </div>
+              <p class="timeline-summary">Membuat alur digital untuk membantu pengguna memilih, memahami, dan menyelesaikan transaksi.</p>
+              <ul class="timeline-points">
+                <li>Mendesain flow dan prototype untuk ticketing serta class package.</li>
+                <li>Menggunakan user research dan A/B testing untuk memperbaiki journey.</li>
+                <li>Bekerja bersama developer agar desain siap diimplementasikan.</li>
+              </ul>
+              <div class="timeline-tags"><span>UX Research</span><span>UI Design</span><span>Prototype</span></div>
+              <div class="timeline-actions">
+                <button @click="openPortfolio2" class="timeline-button" type="button">Lihat studi kasus</button>
+              </div>
+            </article>
           </div>
 
           <div v-parallax="{ speed: .45, axis: 'y', from: -40, to: 40, opacity: [0.85, 1], blur: [2, 0] }"
             class="timeline-block timeline-block-right">
             <div class="marker"></div>
-            <div class="timeline-content">
-              <h3>GARUDA VISI NUSANTARA</h3>
-              <p><i>September 2017 - June 2018</i></p>
-              <span>WEBSITE DESIGNER</span>
-              <p>Led the design and development of the PTSP WebApp, a
-                comprehensive web application for Jakarta mapping utilizing the CI
-                and Bootstrap framework. <br /> <br />
-                Conducted user research to understand user needs and pain points
-                regarding Jakarta mapping functionalities. <br /> <br />
-                Designed user flows and wireframes to optimize the user experience
-                for navigating and interacting with Jakarta map data. <br /> <br />
-                Developed a responsive and user-friendly interface leveraging the CI
-                and Bootstrap framework, ensuring accessibility across various
-                devices.
-              </p>
-
-              <button @click="openPortfolio"
-                class="bg-emerald-500 active:bg-emerald-600  text-white font-bold hover:shadow-md shadow text-md w-full px-4 py-2 my-4 rounded outline-none focus:outline-none sm:mr-2 mb-1 ease-linear transition-all duration-150"
-                type="button">
-                The Portfolio
-              </button>
-            </div>
+            <article class="timeline-content">
+              <div class="timeline-card-head">
+                <div>
+                  <span class="timeline-kicker">2017—2018</span>
+                  <h3>Garuda Visi Nusantara</h3>
+                </div>
+                <span class="timeline-role">Website Designer</span>
+              </div>
+              <p class="timeline-summary">Menerjemahkan data dan proses layanan publik menjadi web app yang mudah dinavigasi.</p>
+              <ul class="timeline-points">
+                <li>Merancang PTSP WebApp untuk kebutuhan pemetaan Jakarta.</li>
+                <li>Menyusun user flow dan wireframe berdasarkan kebutuhan pengguna.</li>
+                <li>Membangun interface responsif dengan CI dan Bootstrap.</li>
+              </ul>
+              <div class="timeline-tags"><span>Web App</span><span>Information Design</span><span>Bootstrap</span></div>
+              <div class="timeline-actions">
+                <button @click="openPortfolio" class="timeline-button" type="button">Lihat studi kasus</button>
+              </div>
+            </article>
           </div>
-
-        </div>
+        </div>        </div>
       </section>
     </main>
 
@@ -500,148 +486,269 @@ html {
   }
 }
 
-/* ==== TIMELINE (rapi & responsif) ==== */
+/* ==== TIMELINE: case-study cards ==== */
 
-/* container pegang posisi agar ::before menempel */
+.timeline-section-kicker,
+.timeline-kicker {
+  display: block;
+  color: #6ee7b7;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+
+.timeline-heading {
+  font-size: clamp(2.7rem, 7vw, 5.2rem);
+  font-weight: 800;
+  letter-spacing: -0.06em;
+  line-height: 0.95;
+}
+
 .container-timeline {
   position: relative;
-  max-width: 980px;
-  /* biar rapi di desktop */
-  margin: 1rem auto 0;
-  /* pusatkan */
+  max-width: 1080px;
+  margin: 2rem auto 0;
   padding: 0 1rem;
 }
 
-/* garis tengah */
 .container-timeline::before {
   content: "";
   position: absolute;
-  top: 29px;
-  bottom: 22%;
-  /* full height tanpa hardcode */
+  top: 1.75rem;
+  bottom: 2rem;
   left: 50%;
-  width: 3px;
-  transform: translateX(-0%);
-  background: linear-gradient(180deg, #c7e6ff, #e5e7eb, #c7e6ff);
+  width: 2px;
+  transform: translateX(-50%);
+  background: linear-gradient(180deg, rgba(110, 231, 183, 0.7), rgba(148, 163, 184, 0.38), rgba(110, 231, 183, 0.7));
   border-radius: 9999px;
   z-index: 0;
 }
 
-/* 1 item timeline */
 .timeline-block {
   position: relative;
-  padding-bottom: 2.5rem;
-  /* jarak antar item */
+  padding-bottom: 3.5rem;
 }
 
-/* default: konten di kanan garis */
 .timeline-block.timeline-block-right {
-  padding-left: 55%;
-  /* ruang di kiri = area tahun/marker/garis */
-  padding-right: 0;
+  padding-left: 53%;
 }
 
-/* variasi: konten di kiri garis */
 .timeline-block.timeline-block-left {
-  padding-right: 55%;
-  padding-left: 0;
+  padding-right: 53%;
 }
 
-/* marker bulat di garis tengah */
 .marker {
   position: absolute;
   left: 50%;
-  top: 12px;
-  transform: translate(-50%, 0);
-  height: 18px;
-  width: 18px;
+  top: 1.5rem;
+  width: 16px;
+  height: 16px;
+  transform: translateX(-50%);
+  border: 3px solid #03060a;
   border-radius: 9999px;
-  background: #4fc1e9;
-  /* biru lembut */
-  border: 2px solid #f5f7fa;
-  /* ring putih */
-  box-shadow: 0 0 0 4px rgba(79, 193, 233, 0.15);
-  z-index: 1;
-  /* di atas garis */
+  background: #6ee7b7;
+  box-shadow: 0 0 0 5px rgba(110, 231, 183, 0.16), 0 0 22px rgba(110, 231, 183, 0.55);
+  z-index: 2;
 }
 
-/* kartu konten (rounded, shadow, lembut) */
 .timeline-content {
   position: relative;
   z-index: 2;
-  /* di atas garis */
   width: 100%;
-  background: #ffffff;
-  border: 1px solid #e5e7eb;
-  border-radius: 16px;
-  padding: 16px 18px;
-  box-shadow:
-    0 1px 2px rgba(0, 0, 0, 0.04),
-    0 8px 20px -12px rgba(15, 23, 42, 0.25);
+  padding: 1.5rem;
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  border-radius: 1.35rem;
+  background: rgba(255, 255, 255, 0.98);
+  box-shadow: 0 18px 45px rgba(2, 6, 23, 0.18);
   color: #334155;
-  /* slate-700 */
 }
 
-/* tipografi */
+.timeline-card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
 .timeline-content h3 {
-  margin: 0 0 6px 0;
-  font-size: 20px;
-  font-weight: 700;
+  margin: 0.5rem 0 0;
   color: #0f172a;
-  /* slate-900 */
+  font-size: clamp(1.45rem, 3vw, 2rem);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1;
 }
 
-.timeline-content span {
-  display: block;
-  font-size: 14px;
+.timeline-role {
+  max-width: 11rem;
   color: #64748b;
-  /* slate-500 */
-  margin-bottom: 6px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  line-height: 1.35;
+  text-align: right;
 }
 
-.timeline-content p {
-  font-size: 14px;
-  line-height: 1.6;
+.timeline-summary {
+  margin: 1.25rem 0 0;
+  color: #334155;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.55;
+}
+
+.timeline-points {
+  display: grid;
+  gap: 0.65rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.timeline-points li {
+  position: relative;
+  padding-left: 1.1rem;
+  color: #64748b;
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+.timeline-points li::before {
+  content: "·";
+  position: absolute;
+  left: 0;
+  color: #10b981;
+  font-size: 1.4rem;
+  font-weight: 800;
+  line-height: 1rem;
+}
+
+.timeline-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 1.25rem;
+}
+
+.timeline-tags span {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.75rem;
+  padding: 0.35rem 0.65rem;
+  border: 1px solid #dbe4ea;
+  border-radius: 9999px;
   color: #475569;
-  /* slate-600 */
-  margin: 0;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
 }
 
-/* ====== Responsif (≤768px): jadi satu kolom, garis pindah ke kiri) ====== */
+.timeline-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1.35rem;
+}
+
+.timeline-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.5rem;
+  padding: 0.7rem 1rem;
+  border: 1px solid #10b981;
+  border-radius: 9999px;
+  background: #10b981;
+  color: #ffffff;
+  cursor: pointer;
+  font-size: 0.78rem;
+  font-weight: 800;
+  transition: transform 180ms ease, background 180ms ease, box-shadow 180ms ease;
+}
+
+.timeline-button:hover {
+  background: #059669;
+  box-shadow: 0 8px 20px rgba(16, 185, 129, 0.24);
+  transform: translateY(-2px);
+}
+
+.timeline-button-secondary {
+  border-color: #dbe4ea;
+  background: #ffffff;
+  color: #047857;
+}
+
+.timeline-button-secondary:hover {
+  border-color: #10b981;
+  background: #ecfdf5;
+  color: #047857;
+}
+
 @media (max-width: 768px) {
-  .container-timeline {
-    padding-left: 1.25rem;
-    /* ruang untuk garis + marker */
+  .timeline-heading {
+    font-size: clamp(2.7rem, 14vw, 4.2rem);
+    line-height: 0.92;
   }
 
-  /* perbaiki selector yang salah sebelumnya (.container:before) */
+  .container-timeline {
+    margin-top: 1.5rem;
+    padding-left: 1.25rem;
+  }
+
   .container-timeline::before {
     left: 0.75rem;
-    /* geser ke kiri */
     transform: none;
   }
 
-  .timeline-block {
-    padding-left: 0;
-    padding-right: 0;
-    padding-bottom: 1.75rem;
-  }
-
+  .timeline-block,
   .timeline-block.timeline-block-right,
   .timeline-block.timeline-block-left {
-    padding-left: 0;
     padding-right: 0;
+    padding-left: 0;
+    padding-bottom: 2rem;
   }
 
   .marker {
     left: -1rem;
-    /* sejajarkan dengan garis */
-    transform: translate(0, 0);
+    transform: none;
   }
 
   .timeline-content {
     margin-left: 0.2rem;
-    /* offset dari garis */
+    padding: 1.25rem;
+    border-radius: 1.1rem;
+  }
+
+  .timeline-card-head {
+    display: block;
+  }
+
+  .timeline-role {
+    display: block;
+    max-width: none;
+    margin-top: 0.6rem;
+    text-align: left;
+  }
+
+  .timeline-summary {
+    font-size: 0.95rem;
+  }
+
+  .timeline-actions {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .timeline-button {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .timeline-button {
+    transition: none;
   }
 }
 </style>
