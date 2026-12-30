@@ -1,11 +1,11 @@
 <template>
   <div>
     <index-navbar />
-    <section id="home" class="header relative pt-16 items-center flex h-screen max-h-860-px">
-      <div class="container mx-auto items-center flex flex-wrap">
-        <div class="w-full md:w-8/12 lg:w-6/12 xl:w-6/12 px-4">
+    <section id="home" class="header hero-section relative pt-16 items-center flex h-screen max-h-860-px">
+      <div class="container hero-container mx-auto items-center flex flex-wrap">
+        <div class="hero-copy w-full md:w-8/12 lg:w-6/12 xl:w-6/12 px-4">
           <div class="pt-32 sm:pt-0">
-            <div class="max-w-3xl mx-auto text-left py-20 px-6">
+            <div class="hero-content max-w-3xl mx-auto text-left py-20 px-6">
               <span class="inline-flex items-center rounded-full bg-emerald-50 px-4 py-2 text-xs font-bold tracking-[0.18em] text-emerald-700">
                 PRODUCT DESIGN · UX/UI · FRONTEND
               </span>
@@ -26,7 +26,7 @@
                   Diskusikan proyek
                 </a>
               </div>
-              <div class="mt-10 grid max-w-xl grid-cols-3 gap-3 border-t border-slate-200 pt-6">
+              <div class="hero-stats mt-10 max-w-xl border-t border-slate-200 pt-6">
                 <div>
                   <div class="text-2xl font-bold text-slate-900">5+</div>
                   <div class="mt-1 text-xs text-slate-500">tahun pengalaman</div>
@@ -47,7 +47,7 @@
         </div>
       </div>
 
-      <img class="absolute top-0 b-auto right-0 pt-16 sm:w-6/12 -mt-48 sm:mt-0 w-10/12 max-h-860-px" :src="patternVue"
+      <img class="hero-art absolute top-0 b-auto right-0 pt-16 sm:w-6/12 -mt-48 sm:mt-0 w-10/12 max-h-860-px" :src="patternVue"
         alt="..." />
     </section>
 
@@ -120,7 +120,7 @@
             class="text-4xl md:text-5xl font-bold text-white mb-3">
             Experience that ships
           </h1>
-          <p class="mx-auto mb-10 max-w-2xl px-4 text-center text-slate-200">
+          <p class="timeline-intro mx-auto mb-10 max-w-2xl px-4 text-center">
             Beberapa peran dan produk yang membentuk cara saya berpikir tentang pengguna, bisnis, dan teknologi.
           </p>
 
@@ -406,7 +406,92 @@ export default {
   },
 };
 </script>
-<style>
+<style> 
+/* Portfolio layout fallbacks: the checked-in Tailwind bundle may lag behind source utilities. */
+.hero-section {
+  min-height: 720px;
+  overflow: hidden;
+}
+
+.hero-container,
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-art {
+  z-index: 0;
+  pointer-events: none;
+  object-fit: contain;
+}
+
+.hero-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.timeline-intro {
+  color: #cbd5e1;
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    height: auto;
+    min-height: 760px;
+    padding-bottom: 2rem;
+    align-items: flex-start;
+  }
+
+  .hero-container {
+    padding-top: 1.5rem;
+  }
+
+  .hero-copy {
+    position: relative;
+    z-index: 2;
+  }
+
+  .hero-content {
+    padding: 4.5rem 1.25rem 2rem;
+  }
+
+  .hero-art {
+    top: 3.5rem;
+    right: -8rem;
+    width: 34rem;
+    max-width: none;
+    margin-top: 0;
+    opacity: 0.2;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(2.1rem, 9vw, 3rem);
+    line-height: 1.08;
+  }
+
+  .hero-content p {
+    font-size: 1rem;
+  }
+
+  .hero-stats {
+    gap: 0.5rem;
+  }
+
+  .hero-stats > div {
+    min-width: 0;
+  }
+
+  .hero-stats > div > div:first-child {
+    font-size: 1.25rem;
+  }
+
+  .hero-stats > div > div:last-child {
+    font-size: 0.68rem;
+    line-height: 1.25;
+  }
+}
+
 html {
   scroll-behavior: smooth;
 }
