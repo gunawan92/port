@@ -7,7 +7,7 @@
   >
     <div class="mx-auto flex h-16 max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-12">
       <a href="#home" class="flex items-center gap-3" aria-label="Gunawan Portfolio">
-        <img :src="LogoOrca" alt="Gunawan Portfolio" class="h-9 w-auto md:h-11" />
+        <img :src="LogoOrca" alt="Gunawan Portfolio" class="site-logo" />
         <span class="hidden text-xs font-bold tracking-[0.18em] text-slate-500 sm:inline">GUNWP</span>
       </a>
 
@@ -94,5 +94,19 @@ export default {
 <style>
 html {
   scroll-behavior: smooth;
+}
+.site-logo {
+  display: block;
+  width: auto;
+  height: 36px;
+  max-width: 145px;
+  object-fit: contain;
+}
+
+@media (min-width: 768px) {
+  .site-logo {
+    height: 44px;
+    max-width: 180px;
+  }
 }
 </style>
