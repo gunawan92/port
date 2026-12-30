@@ -2,6 +2,7 @@
   <div>
     <index-navbar />
     <section id="home" class="header hero-section relative pt-16 items-center flex h-screen max-h-860-px">
+      <div class="hero-background" :style="heroBackgroundStyle" aria-hidden="true"></div>
       <div class="container hero-container mx-auto items-center flex flex-wrap">
         <div class="hero-copy w-full md:w-8/12 lg:w-6/12 xl:w-6/12 px-4">
           <div class="pt-32 sm:pt-0">
@@ -47,8 +48,6 @@
         </div>
       </div>
 
-      <img class="hero-art absolute top-0 b-auto right-0 pt-16 sm:w-6/12 -mt-48 sm:mt-0 w-10/12 max-h-860-px" :src="patternVue"
-        alt="..." />
     </section>
 
 
@@ -339,6 +338,7 @@ import backGun from "@/assets/img/BgGun.jpg"
 import patternVue from "@/assets/img/pattern_vue.png";
 import stelarAR from "@/assets/img/Port.png";
 import vParallax from "@/composabel/parallaxTitle.js"
+import { getHeroBackgroundStyle } from "@/assets/bg.js"
 import componentBtn from "@/assets/img/component-btn.png";
 import componentProfileCard from "@/assets/img/component-profile-card.png";
 import componentInfoCard from "@/assets/img/component-info-card.png";
@@ -368,6 +368,7 @@ export default {
       stelarAR,
       gun2wp,
       patternVue,
+      heroBackgroundStyle: getHeroBackgroundStyle(patternVue),
       componentBtn,
       componentProfileCard,
       componentInfoCard,
@@ -419,12 +420,6 @@ export default {
   z-index: 2;
 }
 
-.hero-art {
-  z-index: 0;
-  pointer-events: none;
-  object-fit: contain;
-}
-
 .hero-stats {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -454,15 +449,6 @@ export default {
 
   .hero-content {
     padding: 4.5rem 1.25rem 2rem;
-  }
-
-  .hero-art {
-    top: 3.5rem;
-    right: -8rem;
-    width: 34rem;
-    max-width: none;
-    margin-top: 0;
-    opacity: 0.2;
   }
 
   .hero-content h1 {
