@@ -104,7 +104,8 @@
     radial-gradient(circle at 52% 48%, transparent 30%, rgba(0, 0, 0, 0.52) 82%);
 }
 
-.space-black-band > * {
+.space-black-band > div,
+.space-black-band > section {
   position: relative;
   z-index: 1;
 }
