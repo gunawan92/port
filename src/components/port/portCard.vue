@@ -1,7 +1,13 @@
 <template>
     <section id="team" class="relative py-24 bg-[#f5f5f5] overflow-hidden">
-      <h1 class="about-title">Portfolio</h1>
-      <h1 class="about-title-shadow">Portfolio</h1>
+      <div class="relative z-10 px-6 text-center">
+        <span class="text-xs font-bold tracking-[0.2em] text-emerald-300">SELECTED WORK</span>
+        <h1 class="about-title">Portfolio</h1>
+        <h1 class="about-title-shadow">Portfolio</h1>
+        <p class="mx-auto mt-14 max-w-2xl text-sm leading-relaxed text-slate-300 md:text-base">
+          Beberapa produk dan interface yang saya rancang untuk membantu pengguna menyelesaikan pekerjaan dengan lebih mudah.
+        </p>
+      </div>
   
       <div class="carousel-container" ref="container">
         <button class="nav-arrow left" @click="prev">‹</button>
@@ -15,7 +21,7 @@
             :data-index="i"
             @click="go(i)"
           >
-            <img :src="m.img" :alt="`Team Member ${i + 1}`" />
+            <img :src="m.img" :alt="m.name + ' — ' + m.role" />
           </div>
         </div>
   
