@@ -1,97 +1,55 @@
 <template>
-  <footer class="relative bg-blueGray-200 pt-8 pb-6">
-    <div
-      class="bottom-auto top-0 left-0 right-0 w-full absolute pointer-events-none overflow-hidden -mt-20 h-20"
-      style="transform: translateZ(0);"
-    >
-      <svg
-        class="absolute bottom-0 overflow-hidden"
-        xmlns="http://www.w3.org/2000/svg"
-        preserveAspectRatio="none"
-        version="1.1"
-        viewBox="0 0 2560 100"
-        x="0"
-        y="0"
-      >
-        <polygon
-          class="text-blueGray-200 fill-current"
-          points="2560 0 2560 100 0 100"
-        ></polygon>
+  <footer class="relative bg-slate-900 pt-16 pb-8 text-white">
+    <div class="absolute -top-16 left-0 right-0 h-16 overflow-hidden pointer-events-none">
+      <svg class="absolute bottom-0 h-full w-full" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" viewBox="0 0 2560 100">
+        <polygon class="fill-current text-slate-900" points="2560 0 2560 100 0 100"></polygon>
       </svg>
     </div>
     <div class="container mx-auto px-4">
-      <div class="flex flex-wrap text-center lg:text-left">
-        <div class="w-full lg:w-6/12 px-4">
-          <h4 class="text-3xl font-semibold">Let's keep in touch!</h4>
-          <h5 class="text-lg mt-0 mb-2 text-blueGray-600">
-            Find us on any of these platforms, we respond 1-2 business days.
-          </h5>
-          <div class="mt-6 lg:mb-0 mb-6">
-            <button
-              class="bg-white text-lightBlue-600 shadow-lg font-normal h-10 w-10 items-center justify-center align-center rounded-full outline-none focus:outline-none mr-2"
-              type="button"
-               @click="openFacebook"
-            >
-              <i class="fab fa-facebook-square"></i>
-            </button>
-  
-            <button
-              class="bg-white text-blueGray-800 shadow-lg font-normal h-10 w-10 items-center justify-center align-center rounded-full outline-none focus:outline-none mr-2"
-              type="button"
-                @click="openGithub"
-            >
-              <i class="fab fa-github"></i>
-            </button>
-          </div>
-        </div>
-        <div class="w-full lg:w-6/12 px-4">
-          
-          <mailGun />
-        
-        </div>
-      
-        </div>
-      <hr class="my-6 border-blueGray-300" />
-      <div
-        class="flex flex-wrap items-center md:justify-between justify-center"
-      >
-        <div class="w-full md:w-4/12 px-4 mx-auto text-center">
-          <div class="text-sm text-blueGray-500 font-semibold py-1">
-            Copyright © {{ date }} Gunwp
-            <a
-              href="https://www.creative-tim.com?ref=vn-footer"
-              class="text-blueGray-500 hover:text-blueGray-800"
-            >
-              Creative Tim
+      <div class="grid gap-10 lg:grid-cols-2 lg:items-start">
+        <div class="px-2">
+          <span class="text-xs font-bold tracking-[0.2em] text-emerald-400">LET'S BUILD SOMETHING USEFUL</span>
+          <h4 class="mt-4 text-3xl font-bold leading-tight md:text-4xl">
+            Punya produk digital yang perlu dibuat lebih sederhana?
+          </h4>
+          <p class="mt-4 max-w-xl text-slate-300">
+            Ceritakan konteks, masalah, atau ide Anda. Saya akan membalas melalui email dan membantu memetakan langkah berikutnya.
+          </p>
+          <div class="mt-7 flex flex-wrap gap-3">
+            <a href="mailto:gunwp2@gmail.com"
+              class="rounded-full bg-emerald-500 px-5 py-3 text-sm font-bold text-white transition hover:bg-emerald-400">
+              Email Gunawan
             </a>
-            .
+            <a href="https://github.com/gunawan92" target="_blank" rel="noopener"
+              class="rounded-full border border-slate-600 px-5 py-3 text-sm font-bold text-slate-200 transition hover:border-emerald-400 hover:text-emerald-400">
+              GitHub ↗
+            </a>
           </div>
         </div>
+        <div class="px-2">
+          <mailGun />
+        </div>
+      </div>
+      <hr class="my-10 border-slate-700" />
+      <div class="flex flex-col gap-3 text-sm text-slate-400 sm:flex-row sm:items-center sm:justify-between">
+        <span>© {{ date }} Gunawan Wiratma Putra</span>
+        <span>Product Design · UX/UI · Frontend</span>
       </div>
     </div>
   </footer>
 </template>
+
 <script>
 import mailGun from '../port/mailGun.vue';
 
 export default {
-  
   data() {
     return {
       date: new Date().getFullYear(),
     }
   },
   components: {
-  mailGun,
+    mailGun,
   },
-  methods: {
-  openFacebook() {
-    window.open('https://facebook.com/gunawan.wp.7', '_blank');
-  },
-  openGithub() {
-    window.open('https://github.com/gunawan92', '_blank' )
-  }
-},
-
 };
 </script>
