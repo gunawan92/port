@@ -2,7 +2,9 @@
   <div>
     <index-navbar />
     <section id="home" class="header hero-section relative pt-16 items-center flex h-screen max-h-860-px">
-      <div class="hero-background" :style="heroBackgroundStyle" aria-hidden="true"></div>
+      <div class="hero-background" aria-hidden="true">
+        <div data-stela-hero-background class="hero-background-mount"></div>
+      </div>
       <div class="container hero-container mx-auto items-center flex flex-wrap">
         <div class="hero-copy w-full md:w-8/12 lg:w-6/12 xl:w-6/12 px-4">
           <div class="pt-32 sm:pt-0">
@@ -331,10 +333,8 @@ import portCard from "../components/port/portCard.vue";
 import FooterComponent from "@/components/Footers/Footer.vue";
 import stelarBG from "@/assets/img/BG-2.jpg"
 import backGun from "@/assets/img/BgGun.jpg"
-import patternVue from "@/assets/img/pattern_vue.png";
 import stelarAR from "@/assets/img/Port.png";
 import vParallax from "@/composabel/parallaxTitle.js"
-import { getHeroBackgroundStyle } from "@/assets/bg.js"
 import "@/assets/bg.css"
 import componentBtn from "@/assets/img/component-btn.png";
 import componentProfileCard from "@/assets/img/component-profile-card.png";
@@ -364,8 +364,6 @@ export default {
       stelarBG,
       stelarAR,
       gun2wp,
-      patternVue,
-      heroBackgroundStyle: getHeroBackgroundStyle(patternVue),
       componentBtn,
       componentProfileCard,
       componentInfoCard,
@@ -384,6 +382,15 @@ export default {
     portCard,
     parallaxBg,
     skillGun,
+  },
+  mounted() {
+    if (document.querySelector('script[data-hero-background]')) return
+
+    const script = document.createElement('script')
+    script.src = `${process.env.BASE_URL || '/'}bg.js`
+    script.async = true
+    script.dataset.heroBackground = 'true'
+    document.body.appendChild(script)
   },
   methods: {
     openPortfolio() {

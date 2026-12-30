@@ -206,3 +206,20 @@
     opacity: 0.2;
   }
 }
+
+
+/* The real canvas runtime is mounted from public/bg.js. Do not render the legacy pattern image here. */
+.hero-background {
+  background: #03060a;
+}
+
+.hero-background::before,
+.hero-background::after {
+  display: none;
+}
+
+.hero-background-mount {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
