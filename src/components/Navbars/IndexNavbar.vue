@@ -1,58 +1,54 @@
 <template>
   <nav
     :class="[
-      'fixed top-0 left-0 w-full z-50 transition-all duration-300',
-      scrolled ? 'bg-white shadow backdrop-blur' : 'bg-white/90'
+      'fixed top-0 left-0 z-50 w-full transition-all duration-300',
+      scrolled ? 'bg-white/95 shadow-sm backdrop-blur' : 'bg-white/80 backdrop-blur'
     ]"
   >
-    <div class="max-w-7xl mx-auto flex items-center justify-between px-12 h-16">
-      <!-- Logo -->
-      <a href="#home" class="flex items-center space-x-2">
-        <img :src="LogoOrca" alt="Orca" class="h-10 md:h-12 w-auto" />
+    <div class="mx-auto flex h-16 max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-12">
+      <a href="#home" class="flex items-center gap-3" aria-label="Gunawan Portfolio">
+        <img :src="LogoOrca" alt="Gunawan Portfolio" class="h-9 w-auto md:h-11" />
+        <span class="hidden text-xs font-bold tracking-[0.18em] text-slate-500 sm:inline">GUNWP</span>
       </a>
 
-      <!-- Hamburger -->
       <button
-        class="lg:hidden p-2 border rounded-md text-gray-600"
+        class="rounded-lg border border-slate-200 p-2 text-slate-600 transition hover:border-emerald-500 hover:text-emerald-700 lg:hidden"
+        type="button"
+        aria-label="Buka menu"
         @click="setNavbarOpen"
       >
         <i v-if="!navbarOpen" class="fas fa-bars"></i>
         <i v-else class="fas fa-times"></i>
       </button>
 
-      <!-- Menu -->
-      <ul
-        class="hidden lg:flex gap-6 text-gray-700 font-medium"
-      >
-        <li v-for="item in navItems" :key="item.href">
-          <a
-            :href="item.href"
-            class="hover:text-blue-600 transition-colors"
-            @click="closeIfMobile"
-          >
-            {{ item.label }}
-          </a>
-        </li>
-      </ul>
+      <div class="hidden items-center gap-8 lg:flex">
+        <ul class="flex items-center gap-7 text-sm font-medium text-slate-600">
+          <li v-for="item in navItems" :key="item.href">
+            <a :href="item.href" class="transition-colors hover:text-emerald-600" @click="closeIfMobile">
+              {{ item.label }}
+            </a>
+          </li>
+        </ul>
+        <a href="#contact"
+          class="rounded-full bg-slate-900 px-5 py-2.5 text-sm font-bold text-white transition hover:-translate-y-0.5 hover:bg-emerald-600">
+          Start a project
+        </a>
+      </div>
     </div>
 
-    <!-- Mobile menu -->
-    <div
-      v-if="navbarOpen"
-      class="lg:hidden bg-white shadow border-t transition-all duration-300"
-    >
-      <ul class="flex flex-col space-y-2 p-4 text-gray-700 font-medium">
+    <div v-if="navbarOpen" class="border-t border-slate-100 bg-white shadow-lg lg:hidden">
+      <ul class="space-y-1 px-5 py-4 text-sm font-medium text-slate-700">
         <li v-for="item in navItems" :key="item.href">
-          <a
-            :href="item.href"
-            class="block px-3 py-2 hover:bg-gray-100 rounded-lg"
-            @click="closeIfMobile"
-          >
+          <a :href="item.href" class="block rounded-lg px-3 py-3 hover:bg-emerald-50 hover:text-emerald-700" @click="closeIfMobile">
             {{ item.label }}
           </a>
         </li>
+        <li class="pt-2">
+          <a href="#contact" class="block rounded-lg bg-slate-900 px-3 py-3 text-center font-bold text-white" @click="closeIfMobile">
+            Start a project
+          </a>
+        </li>
       </ul>
- 
     </div>
   </nav>
 </template>
@@ -67,10 +63,9 @@ export default {
       LogoOrca,
       navItems: [
         { href: '#home', label: 'Home' },
-        { href: '#about', label: 'About' },
-        // { href: '#services', label: 'Services' },
-        { href: '#portfolio', label: 'Portfolio' },
-        { href: '#skill', label: 'Skill' },
+        { href: '#about', label: 'Experience' },
+        { href: '#portfolio', label: 'Work' },
+        { href: '#skill', label: 'Capabilities' },
         { href: '#contact', label: 'Contact' },
       ],
       scrolled: false,
@@ -88,7 +83,7 @@ export default {
     },
   },
   mounted() {
-    window.addEventListener("scroll", this.handleScroll);
+    window.addEventListener("scroll", this.handleScroll, { passive: true });
   },
   beforeUnmount() {
     window.removeEventListener("scroll", this.handleScroll);

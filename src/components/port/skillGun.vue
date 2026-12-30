@@ -1,168 +1,79 @@
 <template>
-    <section id="skills" class="bg-slate-50 py-20">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <!-- Header -->
-            <div class="flex items-end justify-between flex-wrap gap-4">
-                <div>
-                    <h2 class="text-3xl md:text-4xl font-bold tracking-tight text-slate-900">Skills</h2>
-                    <p class="mt-2 text-slate-600">Ringkasan kemampuan desain & pemrograman.</p>
-                </div>
-                <!-- Toggle View -->
-                <div class="inline-flex btn-secondary overflow-hidden">
-                    <button class="px-4 py-2 text-sm font-semibold  bg-green-700 hover:bg-green-900 transition"
-                        :class="view === 'progress' ? 'text-white' : 'text-slate-700'"
-                        @click="view = 'progress'">
-                        Progress
-                    </button>
-                    <button class="px-4 py-2 text-sm font-semibold transition-all  bg-green-700 hover:bg-green-900"
-                        :class="view === 'rating' ? 'text-white' : 'text-slate-700'"
-                        @click="view = 'rating'">
-                        Rating
-                    </button>
-                </div>
+  <section id="skills" class="bg-slate-50 py-24">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <span class="text-xs font-bold tracking-[0.2em] text-emerald-600">CAPABILITIES</span>
+        <h2 class="mt-3 text-3xl font-bold tracking-tight text-slate-900 md:text-5xl">Cara saya membantu produk bergerak maju.</h2>
+        <p class="mt-4 text-lg leading-relaxed text-slate-600">
+          Bukan hanya membuat layar yang terlihat bagus. Saya menghubungkan kebutuhan pengguna, tujuan bisnis,
+          dan implementasi teknis menjadi keputusan produk yang bisa dikerjakan.
+        </p>
+      </div>
+
+      <div class="mt-12 grid gap-5 md:grid-cols-2">
+        <article v-for="item in capabilities" :key="item.title"
+          class="group rounded-3xl border border-slate-200 bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-emerald-300 hover:shadow-xl">
+          <div class="flex items-start justify-between gap-4">
+            <div class="flex h-11 w-11 items-center justify-center rounded-2xl bg-emerald-50 text-lg font-bold text-emerald-700">
+              {{ item.number }}
             </div>
-
-            <!-- Tabs -->
-            <div class="mt-8">
-                <div class="inline-flex rounded-xl ring-1 ring-slate-200 bg-white overflow-hidden">
-                    <button v-for="tab in tabs" :key="tab.key"
-                        class="px-4 py-2 text-sm font-semibold transition hover:bg-slate-50"
-                        :class="currentTab === tab.key ? 'text-white bg-emerald-600 hover:bg-emerald-600' : 'text-slate-700'"
-                        @click="currentTab = tab.key">
-                        {{ tab.label }}
-                    </button>
-                </div>
-            </div>
-
-            <!-- Grid Skills -->
-            <div class="mt-10 grid md:grid-cols-2 gap-6">
-                <div v-for="(item, idx) in activeSkills" :key="idx"
-                    class="rounded-2xl bg-white ring-1 ring-slate-200 p-5 hover:shadow-md transition">
-                    <div class="flex items-start justify-between gap-4">
-                        <div>
-                            <h3 class="text-base md:text-lg font-semibold text-slate-900">{{ item.name }}</h3>
-                            <p v-if="item.desc" class="text-sm text-slate-500 mt-0.5">{{ item.desc }}</p>
-                        </div>
-                        <span v-if="view === 'progress'" class="text-sm font-semibold text-slate-700">{{ item.value
-                            }}%</span>
-                        <span v-else class="text-sm font-semibold text-slate-700">{{ item.rating }}/5</span>
-                    </div>
-
-                    <!-- PROGRESS VIEW -->
-                    <div v-if="view === 'progress'" class="mt-3">
-                        <div class="h-2.5 w-full rounded-full bg-slate-100 overflow-hidden">
-                            <div class="h-full rounded-full bg-gradient-to-r from-emerald-500 to-emerald-600 transition-[width] duration-700 ease-out"
-                                :style="{ width: item.value + '%' }" />
-                            <div class="flex items-center">
-                                <div class="relative w-full">
-                                    <div class="overflow-hidden h-2 text-xs flex rounded bg-emerald-200">
-                                        <div :style="{ width: item.value + '%' }"
-                                            class="shadow-none flex flex-col text-center whitespace-nowrap text-white justify-center bg-emerald-500">
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- badges tools -->
-                        <div v-if="item.tools?.length" class="mt-3 flex flex-wrap gap-2">
-                            <span v-for="tool in item.tools" :key="tool"
-                                class="inline-flex items-center rounded-full bg-white px-2.5 py-1 text-xs font-medium ring-1 ring-slate-200 text-slate-600">
-                                {{ tool }}
-                            </span>
-                        </div>
-                    </div>
-
-                    <!-- RATING VIEW -->
-                    <div v-else class="mt-3">
-                        <div class="flex items-center gap-2">
-                            <div class="flex items-center gap-1.5">
-                                <span v-for="i in 5" :key="i" class="inline-block h-2.5 w-6 rounded-full transition"
-                                    :class="i <= item.rating ? 'bg-emerald-500' : 'bg-slate-200'" />
-                            </div>
-                            <span class="text-xs text-slate-500">({{ ratingLabel(item.rating) }})</span>
-                        </div>
-                        <div v-if="item.tools?.length" class="mt-3 flex flex-wrap gap-2">
-                            <span v-for="tool in item.tools" :key="tool"
-                                class="inline-flex items-center rounded-full bg-white px-2.5 py-1 text-xs font-medium ring-1 ring-slate-200 text-slate-600">
-                                {{ tool }}
-                            </span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- CTA / note -->
-            <div class="mt-8 text-xs text-slate-500">
-                *Nilai bersifat indikatif untuk gambaran kemampuan dan fokus kerja.
-            </div>
-        </div>
-    </section>
+            <span class="rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-500">{{ item.focus }}</span>
+          </div>
+          <h3 class="mt-6 text-xl font-bold text-slate-900">{{ item.title }}</h3>
+          <p class="mt-2 leading-relaxed text-slate-600">{{ item.description }}</p>
+          <div class="mt-5 flex flex-wrap gap-2">
+            <span v-for="tool in item.tools" :key="tool"
+              class="rounded-full border border-slate-200 px-3 py-1 text-xs font-medium text-slate-500">{{ tool }}</span>
+          </div>
+          <div class="mt-6 border-t border-slate-100 pt-4 text-sm font-semibold text-emerald-700">
+            {{ item.output }}
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
 </template>
 
 <script>
-
 export default {
-    name: 'SkillGun',
-    data() {
-        return {
-            view: 'progress', // 'progress' | 'rating'
-            currentTab: 'design',
-            tabs: [
-                { key: 'design', label: 'Design' },
-                { key: 'code', label: 'Code' },
-            ],
-            skills: {
-                design: [
-                    { name: 'UX Research', value: 85, rating: 4, tools: ['Interview', 'Usability Test', 'GA'], desc: 'Riset, analisis perilaku, validasi' },
-                    { name: 'UI Design', value: 90, rating: 5, tools: ['Figma', 'Design System', 'Auto Layout'], desc: 'High-fidelity, DS, prototyping' },
-                    { name: 'Prototyping', value: 88, rating: 5, tools: ['Figma Prototype', 'Lottie'], desc: 'Interactive flow & micro-interactions' },
-                    { name: 'Branding', value: 75, rating: 4, tools: ['Illustrator', 'Photoshop'], desc: 'Aplikasi identitas visual' },
-                    { name: 'Motion / Video', value: 70, rating: 3, tools: ['After Effects', 'Premiere'], desc: 'Motion asset, edit video' },
-                ],
-                code: [
-                    { name: 'HTML / CSS', value: 90, rating: 5, tools: ['Tailwind', 'Bootstrap 5'], desc: 'Semantik & utility-first' },
-                    { name: 'Vue.js', value: 80, rating: 4, tools: ['Vue 3', 'Pinia/Vuex (basic)'], desc: 'SPA, komponen, state mgmt (basic)' },
-                    { name: 'JavaScript', value: 75, rating: 4, tools: ['ES6+', 'Fetch API'], desc: 'Interaksi, modularitas dasar' },
-                    { name: 'Node.js', value: 55, rating: 3, tools: ['Express (newbie)'], desc: 'API dasar & tooling' },
-                    { name: 'PHP', value: 60, rating: 3, tools: ['WordPress'], desc: 'Theme & integrasi dasar' },
-                ],
-            },
-        }
-    },
-    computed: {
-        activeSkills() {
-            return this.skills[this.currentTab] || []
+  name: 'SkillGun',
+  data() {
+    return {
+      capabilities: [
+        {
+          number: '01',
+          focus: 'Understand',
+          title: 'UX Research & Product Thinking',
+          description: 'Memetakan perilaku, pain point, dan prioritas pengguna sebelum keputusan visual dibuat.',
+          tools: ['Interview', 'Usability Test', 'Analytics'],
+          output: 'Output: insight, user flow, dan prioritas fitur',
         },
-    },
-    methods: {
-        ratingLabel(n) {
-            return ({
-                1: 'Basic',
-                2: 'Junior',
-                3: 'Intermediate',
-                4: 'Advanced',
-                5: 'Expert',
-            }[n] || 'Level')
+        {
+          number: '02',
+          focus: 'Design',
+          title: 'UI Design & Design System',
+          description: 'Menerjemahkan kebutuhan produk menjadi interface yang konsisten, jelas, dan siap dipakai lintas perangkat.',
+          tools: ['Figma', 'Design System', 'Auto Layout'],
+          output: 'Output: wireframe, high-fidelity UI, dan prototype',
         },
-    },
+        {
+          number: '03',
+          focus: 'Validate',
+          title: 'Prototype & Interaction',
+          description: 'Menguji alur penting melalui prototype interaktif sebelum biaya implementasi menjadi besar.',
+          tools: ['Figma Prototype', 'Micro-interaction', 'Lottie'],
+          output: 'Output: prototype dan skenario validasi',
+        },
+        {
+          number: '04',
+          focus: 'Ship',
+          title: 'Frontend Collaboration',
+          description: 'Menjaga agar keputusan desain tetap hidup ketika masuk ke kode dan bisa dipahami oleh developer.',
+          tools: ['Vue.js', 'HTML/CSS', 'Tailwind'],
+          output: 'Output: handoff yang jelas dan implementasi responsif',
+        },
+      ],
+    }
+  },
 }
 </script>
-
-<style scoped>
-/* Subtle enter animation */
-:where(#skills) .rounded-2xl {
-    animation: cardIn .5s ease both;
-}
-
-@keyframes cardIn {
-    from {
-        transform: translateY(8px);
-        opacity: 0;
-    }
-
-    to {
-        transform: translateY(0);
-        opacity: 1;
-    }
-}
-</style>
