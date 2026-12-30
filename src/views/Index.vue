@@ -339,6 +339,7 @@ import patternVue from "@/assets/img/pattern_vue.png";
 import stelarAR from "@/assets/img/Port.png";
 import vParallax from "@/composabel/parallaxTitle.js"
 import { getHeroBackgroundStyle } from "@/assets/bg.js"
+import "@/assets/bg.css"
 import componentBtn from "@/assets/img/component-btn.png";
 import componentProfileCard from "@/assets/img/component-profile-card.png";
 import componentInfoCard from "@/assets/img/component-info-card.png";
