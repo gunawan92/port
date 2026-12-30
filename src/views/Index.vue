@@ -5,21 +5,43 @@
       <div class="container mx-auto items-center flex flex-wrap">
         <div class="w-full md:w-8/12 lg:w-6/12 xl:w-6/12 px-4">
           <div class="pt-32 sm:pt-0">
-            <section class="max-w-3xl mx-auto text-left py-20 px-6">
-              <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
-                Crafting Seamless & Meaningful Digital Experiences
+            <div class="max-w-3xl mx-auto text-left py-20 px-6">
+              <span class="inline-flex items-center rounded-full bg-emerald-50 px-4 py-2 text-xs font-bold tracking-[0.18em] text-emerald-700">
+                PRODUCT DESIGN · UX/UI · FRONTEND
+              </span>
+              <h1 class="mt-6 text-4xl md:text-6xl font-bold leading-tight tracking-tight text-gray-900">
+                Saya mengubah alur aplikasi yang rumit menjadi pengalaman digital yang mudah digunakan.
               </h1>
-              <p class="text-lg text-gray-600 leading-relaxed">
-                I started my journey building simple websites and evolved into designing holistic, user-focused
-                interfaces that merge creativity and functionality. With over 5 years of experience in UX Design, I
-                bring ideas to life through clean visuals and thoughtful interaction.
+              <p class="mt-6 max-w-2xl text-lg leading-relaxed text-gray-600">
+                Saya Gunawan, Product Designer dan UIX Programmer dengan pengalaman lebih dari 5 tahun
+                membangun produk pendidikan, aplikasi operasional, dan platform digital dari riset hingga implementasi.
               </p>
-            </section>
+              <div class="mt-8 flex flex-wrap gap-3">
+                <a href="#portfolio"
+                  class="inline-flex items-center rounded-full bg-emerald-600 px-6 py-3 text-sm font-bold text-white shadow-lg shadow-emerald-600/20 transition hover:-translate-y-0.5 hover:bg-emerald-700">
+                  Lihat karya utama <span class="ml-2">↗</span>
+                </a>
+                <a href="#contact"
+                  class="inline-flex items-center rounded-full border border-slate-300 bg-white px-6 py-3 text-sm font-bold text-slate-700 transition hover:-translate-y-0.5 hover:border-emerald-500 hover:text-emerald-700">
+                  Diskusikan proyek
+                </a>
+              </div>
+              <div class="mt-10 grid max-w-xl grid-cols-3 gap-3 border-t border-slate-200 pt-6">
+                <div>
+                  <div class="text-2xl font-bold text-slate-900">5+</div>
+                  <div class="mt-1 text-xs text-slate-500">tahun pengalaman</div>
+                </div>
+                <div>
+                  <div class="text-2xl font-bold text-slate-900">E2E</div>
+                  <div class="mt-1 text-xs text-slate-500">riset sampai build</div>
+                </div>
+                <div>
+                  <div class="text-2xl font-bold text-slate-900">Jakarta</div>
+                  <div class="mt-1 text-xs text-slate-500">Indonesia</div>
+                </div>
+              </div>
+            </div>
 
-            <!-- <a href="#" target="_blank"
-              class="get-started text-white font-bold mx-4 px-12 py-4 rounded outline-none focus:outline-none mr-1 mb-1 bg-emerald-500 active:bg-emerald-600 uppercase text-sm shadow hover:shadow-lg ease-linear transition-all duration-150">
-              Whatsapp
-            </a> -->
 
           </div>
         </div>
@@ -80,14 +102,10 @@
                 <div class="flex flex-wrap justify-center">
                   <div class="w-full lg:w-9/12 px-4">
                     <p class="mb-4 text-lg leading-relaxed text-blueGray-700">
-                      Starting with basic websites several years ago I
-                      found myself working as Web Designer for
-                      complex projects with a holistic approach soon.
-                      Visually appealing designs, subtle details and
-                      brand guidelines combined to innovative interfaces
-                      across various touch points became my daily
-                      companion. More than 5 years Experience UX
-                      Design
+                      Saya membantu tim menyederhanakan produk digital yang kompleks—mulai dari memahami perilaku pengguna,
+                      merancang alur dan UI, sampai memastikan hasilnya siap diimplementasikan oleh developer.
+                      Fokus saya adalah membuat pengalaman yang bukan hanya terlihat rapi, tetapi juga bekerja
+                      untuk pengguna dan tujuan bisnis.
                     </p>
 
                   </div>
@@ -97,11 +115,14 @@
           </div>
         </div>
         <div class="text-center">
-          <!-- Contoh pakai di heading & paragraf hero -->
+          <!-- Experience highlights -->
           <h1 v-parallax="{ speed: .45, axis: 'y', from: -40, to: 40, opacity: [0.85, 1], blur: [2, 0] }"
-            class="text-4xl md:text-5xl font-bold text-white mb-6">
-            My Journey
+            class="text-4xl md:text-5xl font-bold text-white mb-3">
+            Experience that ships
           </h1>
+          <p class="mx-auto mb-10 max-w-2xl px-4 text-center text-slate-200">
+            Beberapa peran dan produk yang membentuk cara saya berpikir tentang pengguna, bisnis, dan teknologi.
+          </p>
 
         </div>
         <div class="container-timeline">
@@ -134,7 +155,7 @@
               <button @click="openProject"
                 class="bg-emerald-500 active:bg-emerald-600  text-white font-bold hover:shadow-md shadow text-md w-full px-4 py-2 my-4 rounded outline-none focus:outline-none sm:mr-2 mb-1 ease-linear transition-all duration-150"
                 type="button">
-                lastest projects
+                Lihat proyek terbaru
               </button>
             </div>
           </div>
