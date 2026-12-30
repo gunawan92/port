@@ -8,14 +8,13 @@
           <div class="pt-32 sm:pt-0">
             <div class="hero-content max-w-3xl mx-auto text-left py-20 px-6">
               <span class="inline-flex items-center rounded-full bg-emerald-50 px-4 py-2 text-xs font-bold tracking-[0.18em] text-emerald-700">
-                PRODUCT DESIGN · UX/UI · FRONTEND
+                CREATIVE TECHNOLOGIST · DKV · UI/UX · FRONTEND
               </span>
               <h1 class="mt-6 text-4xl md:text-6xl font-bold leading-tight tracking-tight text-gray-900">
-                Saya mengubah alur aplikasi yang rumit menjadi pengalaman digital yang mudah digunakan.
+                Ide berani. Visual kuat. Produk digital yang bekerja.
               </h1>
               <p class="mt-6 max-w-2xl text-lg leading-relaxed text-gray-600">
-                Saya Gunawan, Product Designer dan UIX Programmer dengan pengalaman lebih dari 5 tahun
-                membangun produk pendidikan, aplikasi operasional, dan platform digital dari riset hingga implementasi.
+                Saya menggabungkan latar belakang Desain Komunikasi Visual dengan UI/UX dan frontend untuk mengubah ide yang tidak biasa menjadi produk digital yang mudah dipahami dan digunakan.
               </p>
               <div class="mt-8 flex flex-wrap gap-3">
                 <a href="#portfolio"
@@ -33,12 +32,12 @@
                   <div class="mt-1 text-xs text-slate-500">tahun pengalaman</div>
                 </div>
                 <div>
-                  <div class="text-2xl font-bold text-slate-900">E2E</div>
-                  <div class="mt-1 text-xs text-slate-500">riset sampai build</div>
+                  <div class="text-2xl font-bold text-slate-900">S.Ds.</div>
+                  <div class="mt-1 text-xs text-slate-500">Desain Komunikasi Visual</div>
                 </div>
                 <div>
-                  <div class="text-2xl font-bold text-slate-900">Jakarta</div>
-                  <div class="mt-1 text-xs text-slate-500">Indonesia</div>
+                  <div class="text-2xl font-bold text-slate-900">Ide → Build</div>
+                  <div class="mt-1 text-xs text-slate-500">visual sampai teknologi</div>
                 </div>
               </div>
             </div>
@@ -52,16 +51,16 @@
 
 
 
-    <main id="about" class="scroll-mt-24 bg-slate-50">
-      <section class="relative block h-600-px">
+    <main id="about" class="scroll-mt-24 space-black-band">
+      <section class="space-black-panel relative block h-600-px">
         <div class="absolute top-2 w-full h-full">
-          <span id="blackOverlay" class="w-full h-full absolute opacity-100 bg-black"></span>
+          <span id="blackOverlay" class="w-full h-full absolute opacity-80 bg-black"></span>
         </div>
 
         <img v-parallax="{ speed: .45, axis: 'y', from: -40, to: 40, opacity: [0.85, 1], blur: [2, 0] }"
           class="relative -top-4 max-h-420-px" :src="stelarAR" alt="..." />
       </section>
-      <section class="relative py-10 bg-cover" :style="{ backgroundImage: `url(${backGun})` }">
+      <section class="space-black-panel space-profile-panel relative py-10 bg-cover" :style="{ backgroundImage: `url(${backGun})` }">
         <div class="container mx-auto px-4 py-0">
           <div class="relative flex flex-col min-w-0 break-words bg-white w-full mb-6 shadow-xl rounded-lg -mt-64">
             <div class="px-6">
@@ -101,10 +100,7 @@
                 <div class="flex flex-wrap justify-center">
                   <div class="w-full lg:w-9/12 px-4">
                     <p class="mb-4 text-lg leading-relaxed text-blueGray-700">
-                      Saya membantu tim menyederhanakan produk digital yang kompleks—mulai dari memahami perilaku pengguna,
-                      merancang alur dan UI, sampai memastikan hasilnya siap diimplementasikan oleh developer.
-                      Fokus saya adalah membuat pengalaman yang bukan hanya terlihat rapi, tetapi juga bekerja
-                      untuk pengguna dan tujuan bisnis.
+                      Saya Gunawan Wiratma Putra, S.Ds., berlatar belakang Desain Komunikasi Visual. Saya memulai dari dunia visual, branding, dan komunikasi, lalu berkembang ke UI/UX, frontend, dan produk digital.\n                      Kekuatan saya ada pada ide yang berani, visual thinking, dan kemampuan menerjemahkan konsep menjadi teknologi yang bisa digunakan.
                     </p>
 
                   </div>
@@ -243,7 +239,7 @@
       </section>
     </main>
 
-    <section id="skill" class=" md:mt-2 pb-2 relative">
+    <section id="skill" class="space-white-band md:mt-2 pb-2 relative">
       <div class="container mx-auto px-4 pb-2 pt-4">
           <skillGun />
 <!-- 
@@ -317,7 +313,7 @@
   heightClass="h-[800px] md:h-[1200px]"
   overlay="bg-black/10"
   id="portfolio"
-  class="bg-black relative bg-cover bg-center bg-no-repeat overflow-hidden"
+  class="space-black-band relative bg-cover bg-center bg-no-repeat overflow-hidden"
 >
   <portCard />
 </parallaxBg>
