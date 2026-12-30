@@ -4,8 +4,8 @@
             class="bg-white shadow-xl rounded-2xl p-8 mx-auto max-w-2xl space-y-6 border border-gray-100">
             <!-- Input Nama -->
             <div>
-                <label class="block text-gray-700 font-medium mb-2 text-left">Name</label>
-                <input v-model="name" type="text" placeholder="Your full name"
+                <label class="block text-gray-700 font-medium mb-2 text-left">Nama</label>
+                <input v-model="name" type="text" placeholder="Nama lengkap Anda"
                     class="w-full border border-gray-300 focus:ring-2 focus:ring-emerald-400 focus:border-emerald-400 rounded-lg px-4 py-3 transition-all duration-200 outline-none"
                     required />
             </div>
@@ -20,8 +20,8 @@
 
             <!-- Pesan -->
             <div>
-                <label class="block text-gray-700 font-medium mb-2 text-left">Message</label>
-                <textarea v-model="message" rows="5" placeholder="Write your message..."
+                <label class="block text-gray-700 font-medium mb-2 text-left">Kebutuhan atau pesan</label>
+                <textarea v-model="message" rows="5" placeholder="Ceritakan ide, kebutuhan, atau masalah Anda..."
                     class="w-full border border-gray-300 focus:ring-2 focus:ring-emerald-400 focus:border-emerald-400 rounded-lg px-4 py-3 transition-all duration-200 outline-none resize-none"
                     required></textarea>
             </div>
@@ -30,20 +30,20 @@
             <div class="text-center w-full">
                 <button :disabled="loading"
                     class="bg-emerald-600 w-full hover:bg-emerald-700 active:bg-emerald-800 text-white px-8 py-3 rounded-lg font-semibold text-lg shadow-md hover:shadow-lg transition-all duration-200 disabled:opacity-60">
-                    {{ loading ? 'Sending...' : 'Send' }}
+                    {{ loading ? 'Kirim pesaning...' : 'Kirim pesan' }}
                 </button>
             </div>
 
             <!-- Notifikasi -->
             <transition name="fade">
                 <p v-if="ok" class="text-center text-emerald-600 font-semibold mt-4 animate-bounce">
-                    ✅ Thank you! Your message has been sent.
+                    ✅ Terima kasih! Pesan Anda sudah terkirim.
                 </p>
             </transition>
 
             <transition name="fade">
                 <p v-if="error" class="text-center text-red-600 font-semibold mt-4">
-                    ❌ Failed to send message. Please try again.
+                    ❌ Pesan gagal dikirim. Silakan coba lagi.
                 </p>
             </transition>
         </form>
