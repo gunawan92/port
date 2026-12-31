@@ -1,5 +1,4 @@
 # Change Log
-o
 ## [1.1.0] 2021-03-19
 ### Bug fixing
 - Rename `master` branch to `main`
